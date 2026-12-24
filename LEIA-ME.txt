@@ -1,0 +1,11 @@
+SUPER FAMÍLIA PARTY — 4.0.3
+1. Extraia o ZIP.
+2. Envie jogo.html, sfp-manifest.webmanifest, sfp-sw.js, sfp-icon-192.png e sfp-icon-512.png para a raiz do seu repositório GitHub, ao lado dos jogos anteriores.
+3. Não altere o index.html nem as regras do Firebase.
+4. Aguarde o GitHub Pages concluir a implantação.
+5. Abra https://brtpaulorbt-creator.github.io/super-familia-party/jogo.html em todos os aparelhos.
+6. Android: toque em Instalar app (ou menu do Chrome > Instalar app).
+   iOS: abra no Safari > Compartilhar > Adicionar à Tela de Início.
+7. Faça os testes em uma sala NOVA. Preserve o arquivo anterior para retorno se necessário.
+O multiplayer requer internet e conexão ao Firebase. O modo teste local é separado.
+O endereço jogo.html será o endereço estável para futuras atualizações.
