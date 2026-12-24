@@ -1,4 +1,4 @@
-SUPER FAMÍLIA PARTY — 4.0.3
+SUPER FAMÍLIA PARTY — 4.0.4
 1. Extraia o ZIP.
 2. Envie jogo.html, sfp-manifest.webmanifest, sfp-sw.js, sfp-icon-192.png e sfp-icon-512.png para a raiz do seu repositório GitHub, ao lado dos jogos anteriores.
 3. Não altere o index.html nem as regras do Firebase.
@@ -9,3 +9,5 @@ SUPER FAMÍLIA PARTY — 4.0.3
 7. Faça os testes em uma sala NOVA. Preserve o arquivo anterior para retorno se necessário.
 O multiplayer requer internet e conexão ao Firebase. O modo teste local é separado.
 O endereço jogo.html será o endereço estável para futuras atualizações.
+
+Atualização 4.0.4: substitua jogo.html e sfp-sw.js pelos novos arquivos. Os ícones e manifesto são iguais; mantenha-os. Feche e reabra o app em todos os aparelhos e confira a versão no rodapé do controle. Não misture versões na mesma sala.
