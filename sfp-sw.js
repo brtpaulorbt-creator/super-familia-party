@@ -1,5 +1,5 @@
 /* Cache only this game's public static shell. Firebase traffic is never intercepted. */
-const CACHE='sfp-natal-shell-405';
+const CACHE='sfp-natal-shell-406';
 const FILES=['jogo.html','sfp-manifest.webmanifest','sfp-icon-192.png','sfp-icon-512.png'];
 const URLS=FILES.map(f=>new URL(f,self.registration.scope).href);
 self.addEventListener('install',event=>{
